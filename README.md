@@ -1,1 +1,1 @@
-#2 level folder creation with selected names
+# 2-level folder creation with selected names
